@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="theme.css?v=3">
+  <link rel="stylesheet" href="theme.css?v=2026-v2">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -22,18 +22,18 @@
 <header class="topbar" id="topbar">
   <div class="topbar-inner">
     <a class="brand" href="#top" aria-label="Accueil"><span class="brand-mark">AG</span><span class="brand-name">Alaeddine Ghorbel</span></a>
-    <nav class="nav" aria-label="Navigation principale"><a href="#profil">Profil</a><a href="#expertise">Compétences</a><a href="#experience">Expérience</a><a href="#projets">Projets</a><a href="#formation">Formation</a><a href="#langues">Langues</a></nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Ouvrir le menu"><span></span><span></span></button><nav class="nav" id="primary-nav" aria-label="Navigation principale"><a href="#profil">Profil</a><a href="#expertise">Compétences</a><a href="#experience">Expérience</a><a href="#projets">Projets</a><a href="#formation">Formation</a><a href="#langues">Langues</a></nav>
     <a class="nav-cta" href="#contact">Me contacter</a>
   </div>
 </header>
 
 <main id="top">
-<section class="hero container">
+<section class="hero container hero-v2">
   <div class="hero-copy reveal">
-    <p class="eyebrow"><span class="eyebrow-line"></span>Consultant ERP · Technico-fonctionnel</p>
-    <h1>Je transforme les besoins terrain en <em>solutions qui fonctionnent.</em></h1>
+    <p class="eyebrow"><span class="status-dot"></span>Disponible pour de nouvelles opportunités <span class="eyebrow-line"></span></p><p class="hero-role">CONSULTANT ERP <span>·</span> INTÉGRATION &amp; DÉPLOIEMENT</p>
+    <h1>Le terrain.<br>Le métier.<br><em>La solution.</em></h1>
     <p class="lead">Déploiement ERP, intégration, tests, support applicatif, SQL et formation utilisateurs — avec une approche terrain&nbsp;: comprendre le besoin, faire fonctionner la solution et accompagner les équipes jusqu'à l'autonomie.</p>
-    <div class="hero-actions"><a class="btn btn-primary" href="Ghorbel_Alaeddine_cv.pdf" download><i data-lucide="download"></i> Télécharger mon CV</a><a class="btn btn-ghost" href="#contact">Me contacter <i data-lucide="mail"></i></a><a class="hero-secondary-link" href="#experience">Voir mon parcours <i data-lucide="arrow-down-right"></i></a></div>
+    <div class="hero-actions hero-actions-v2"><a class="btn btn-primary" href="Ghorbel_Alaeddine_cv.pdf" download><i data-lucide="download"></i> Télécharger mon CV</a><a class="btn btn-ghost" href="#contact">Me contacter <i data-lucide="mail"></i></a><a class="hero-secondary-link" href="#experience">Voir mon parcours <i data-lucide="arrow-down-right"></i></a></div>
     <ul class="hero-contact" aria-label="Coordonnées">
       <li><i data-lucide="map-pin"></i> Sfax, Tunisie</li>
       <li><a href="tel:+21698794921"><i data-lucide="phone"></i> +216 98 794 921</a></li>
@@ -42,13 +42,13 @@
     </ul>
     <ul class="hero-meta"><li><i data-lucide="globe"></i> Tunisie · Maroc · À distance</li></ul>
   </div>
-  <figure class="portrait reveal delay-1">
+  <figure class="portrait reveal delay-1 portrait-v2">
     <div class="portrait-frame"><div class="monogram" aria-hidden="true"><span class="ring ring-1"></span><span class="ring ring-2"></span><span class="monogram-letters">AG</span><span class="monogram-sub">Sfax · Tunisie</span></div><img src="photo.png" alt="Portrait d'Alaeddine Ghorbel" onerror="this.remove()"></div>
-    <figcaption class="portrait-caption"><span class="caption-kicker">Profil terrain</span><strong>ERP · Métier · Technique</strong><span>Le lien entre les utilisateurs, le métier et l'équipe technique — jusqu'au démarrage.</span></figcaption>
+    <figcaption class="portrait-caption portrait-caption-v2"><span class="caption-kicker">Profil terrain</span><strong>ERP · Métier · Technique</strong><span>Le lien entre les utilisateurs, le métier et l'équipe technique — jusqu'au démarrage.</span></figcaption>
   </figure>
 </section>
 
-<section class="stats container reveal" aria-label="Chiffres clés">
+<section class="stats container reveal stats-v2" aria-label="Chiffres clés">
   <div class="stat"><strong>2019</strong><span>Consultant chez CLINISYS, depuis novembre</span></div><div class="stat"><strong>TN · MA</strong><span>Déploiements et support sur deux pays</span></div><div class="stat"><strong>3</strong><span>Secteurs&nbsp;: santé, commerce et industrie</span></div><div class="stat"><strong>2</strong><span>Projets personnels web &amp; mobile</span></div>
 </section>
 <section id="profil" class="section container">
@@ -120,6 +120,8 @@
 
 <script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js"></script>
 <script>
-if(window.lucide)lucide.createIcons();document.getElementById('year').textContent=new Date().getFullYear();var bar=document.getElementById('topbar');var onScroll=function(){bar.classList.toggle('scrolled',window.scrollY>12)};window.addEventListener('scroll',onScroll,{passive:true});onScroll();var items=document.querySelectorAll('.reveal');if('IntersectionObserver'in window){var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});items.forEach(function(el){io.observe(el)})}else{items.forEach(function(el){el.classList.add('in')})}
+if(window.lucide)lucide.createIcons();
+var menuBtn=document.querySelector('.menu-toggle'),menu=document.querySelector('.nav');if(menuBtn&&menu){menuBtn.addEventListener('click',function(){var open=menuBtn.getAttribute('aria-expanded')==='true';menuBtn.setAttribute('aria-expanded',String(!open));menu.classList.toggle('nav-open',!open)});menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menuBtn.setAttribute('aria-expanded','false');menu.classList.remove('nav-open')})})}
+document.getElementById('year').textContent=new Date().getFullYear();var bar=document.getElementById('topbar');var onScroll=function(){bar.classList.toggle('scrolled',window.scrollY>12)};window.addEventListener('scroll',onScroll,{passive:true});onScroll();var items=document.querySelectorAll('.reveal');if('IntersectionObserver'in window){var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});items.forEach(function(el){io.observe(el)})}else{items.forEach(function(el){el.classList.add('in')})}
 </script>
 </body></html>
