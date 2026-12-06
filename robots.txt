@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alaeddineghorbel.github.io/sitemap.xml
